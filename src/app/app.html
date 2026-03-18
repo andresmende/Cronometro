@@ -1,0 +1,21 @@
+<main class="contenedor-cronometro">
+  <h1>{{ title() }}</h1>
+  
+  <div class="display">
+    {{ tiempoFormateado() }}
+  </div>
+
+  <div class="controles">
+    <button (click)="iniciar()" [disabled]="enMarcha()" class="btn btn-iniciar">
+      Iniciar
+    </button>
+    <button (click)="pausar()" [disabled]="!enMarcha()" class="btn btn-pausar">
+      Pausar
+    </button>
+    <button (click)="reiniciar()" class="btn btn-reiniciar">
+      Reiniciar
+    </button>
+  </div>
+</main>
+
+<router-outlet />
